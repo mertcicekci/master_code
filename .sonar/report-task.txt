@@ -1,0 +1,6 @@
+projectKey=Parquet_Reader
+serverUrl=http://localhost:9000
+serverVersion=26.1.0.118079
+dashboardUrl=http://localhost:9000/dashboard?id=Parquet_Reader
+ceTaskId=109731ce-54b5-445a-9612-50d4ae8e85cd
+ceTaskUrl=http://localhost:9000/api/ce/task?id=109731ce-54b5-445a-9612-50d4ae8e85cd
